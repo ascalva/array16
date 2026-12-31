@@ -75,7 +75,7 @@ and devices by role; a device's driver is any callable `module:attribute`. `benc
 simulated board as the `array`.
 
 **The guide's instruments and the twin bench** (`array16/guide/`, `array16/twin/`, `designs/`, `benches/twin_r1.toml`;
-stage 0 of experiment 2, 2026-11-22, commit 60e6235 with its CI fixed in 3b878fa; `docs/KNOTTED_GUIDE.md` sections 8.1
+stage 0 of experiment 2, 2026-11-22, commit 146e0d3 with its CI fixed in 5a6df5d; `docs/KNOTTED_GUIDE.md` sections 8.1
 to 8.3). The knotted study's tools, made modules: each has tests that would catch it wrong and is held to the study's
 numbers, and DR-0 runs on them (`tests/test_twin_dr0.py`).
 
@@ -150,9 +150,9 @@ Q is 214, not 381, and a 1 eV well on T915-S takes 0.89 W, not 0.50 W. Brought u
 section 3.6, and stage 1's registered bands and verdicts are in its section 10.
 
 **Experiment 2, stage 1: the calibration rung** (`experiments/twin_rung1.py`, `experiments/twin_rung1/`, 2026-11-22).
-Registered at 3e2149f (`PROTOCOL.md`, `predictions.json`, `predictions.md`, `slot_straight.toml` and the script with the
+Registered at 0588195 (`PROTOCOL.md`, `predictions.json`, `predictions.md`, `slot_straight.toml` and the script with the
 constants its criteria read), run once from that commit on `benches/twin_r1.toml`, 14 shots and 6172 electrons in
-2 h 5 min, and recorded at f17352b (`runs.jsonl`, `results.json`, `results.md`), every record clean and made at the
+2 h 5 min, and recorded at e6d7269 (`runs.jsonl`, `results.json`, `results.md`), every record clean and made at the
 registered commit. `REPORT.md` reports it: the verdicts, what the misses mean, and in its section 6 what was read from
 the results afterwards, as Hypotheses, each with the stage-2 shot that tests it. Its six figures (`holds`, `wells`,
 `fractions`, `must_fail`, `paths`, `along`) are drawn from the committed records alone by
@@ -225,7 +225,7 @@ against the distance to the null).
   126 mW on two facing boards at 1.68 GHz, and 542 V and 14.7 W on one board at 3.46 GHz. At 1 GHz four rods take 15 V
   and 11 mW at q = 0.53, while one board's null would sit at q = 1.73, past Mathieu's 0.908 (RFG-3).
 
-**The first run** (`experiments/accelerator_study.py`, on the core since a4b2d71 and reported in
+**The first run** (`experiments/accelerator_study.py`, on the core since 07368f2 and reported in
 `experiments/accelerator_study.md`; point charges, thin rods; it reproduces the run of 2026-11-16, and its magnetic
 guide is now experiment 1's).
 - 1 GHz quadrupole of four rods 0.5 mm from a trefoil axis (length 277 mm, tightest bend 16.6 mm). At Mathieu
@@ -249,7 +249,7 @@ guide is now experiment 1's).
   - The first run's 0.25 to 1 MΩ suits a metal cavity. A board resonator is about 10 to 100 kΩ (above): 3.2 mW gives
     about 8 to 25 V and 1 W about 140 to 450 V.
 
-**Experiment 1** (`experiments/guide_study.md`; registered at 6c058df, run once, recorded at 85a3ff6). A
+**Experiment 1** (`experiments/guide_study.md`; registered at 835b9ef, run once, recorded at b27018d). A
 magnetic guide wound on five closed curves, 142 shots, ten criteria fixed beforehand.
 - A flat ring lost all 10 electrons within 0.03 lap of the predicted lap. A trefoil, a (1,3) helix on a torus
   and a lifted figure-eight all held electrons. The unknotted helix held four times the gyroradius the trefoil
@@ -670,9 +670,9 @@ Open for the owner at the build stage, from `docs/VIRTUAL_ANTENNA.md`:
 - `.venv` is uv's environment. `.env` is older and holds the openEMS Python modules; `vivaldi_openems.py` and
   `twin_openems_line.py` run there (the latter's `section` stage also under uv). `.twin_cache/` holds the twin's solved
   sections, keyed by their content and the solver's source: regenerable, and ignored by git.
-- CI was red on two pushes (6c058df, 85a3ff6) from a test that demanded bit-identical fields across BLAS
-  libraries; fixed in 892c1ce. Tracked orbits agree across machines to rounding.
-- The commits before 09d3c6d keep the local paths in their history.
+- CI was red on two pushes (835b9ef, b27018d) from a test that demanded bit-identical fields across BLAS
+  libraries; fixed in 5002fd8. Tracked orbits agree across machines to rounding.
+- The commits before b90426f keep the local paths in their history.
 - `formal/Audit.lean` is adapted from the mind-palace's, under the same license.
 - In the simulator's HackRF mode `Array.locate()` finds a steady carrier (25.0°, 30.5° for a source at 25°, 30°);
   `locate(blind=True)` raises an IndexError in `dsp.decode_blind`, which expects more than one channel, and a QPSK

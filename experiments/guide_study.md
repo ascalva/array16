@@ -1,5 +1,5 @@
-<!-- 2026-11-18. Experiment 1 of the particle work. Registered in commit 6c058df (protocol, predictions, criteria),
-run once at that commit, output recorded in 85a3ff6. Code: experiments/guide_study.py on array16.lab and
+<!-- 2026-11-18. Experiment 1 of the particle work. Registered in commit 835b9ef (protocol, predictions, criteria),
+run once at that commit, output recorded in b27018d. Code: experiments/guide_study.py on array16.lab and
 array16.particles. Sections 1 to 4 report the registered test. Section 5 was worked out after the run and is
 marked so. Not reviewed by anyone but its author. -->
 

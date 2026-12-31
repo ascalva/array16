@@ -1341,7 +1341,7 @@ coupons; E2-3 or E2-4 failing reopens S2-C3; E2-14 failing resets DR-11; E2-15 a
 registered orientation; E2-23 failing sends the strips to clips at every station or to k = −1's smaller twist; E2-26
 deciding for lossy bands keeps the charge at 3.4 × 10⁴.
 
-**Stage 1, as run** (`experiments/twin_rung1/`: registered at 3e2149f and run from that commit on
+**Stage 1, as run** (`experiments/twin_rung1/`: registered at 0588195 and run from that commit on
 `benches/twin_r1.toml`, every record from it and its predictions matching the code; the report is
 `experiments/twin_rung1/REPORT.md`). Of 14 shots' 19 checks, 16 pass. R1's well lost its first electron at 0.01179 eV,
 as the exact motion predicted, at 0.01547 eV on the bench, and at 0.03138 eV in the control at q 0.3; R1 held 8.465 eV

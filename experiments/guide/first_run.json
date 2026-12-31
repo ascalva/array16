@@ -1,5 +1,5 @@
 {
- "source": "experiments/accelerator/results.json at commit 1f704e7 (the run of 2026-11-16), section `solenoid`",
+ "source": "experiments/accelerator/results.json at commit 607f458 (the run of 2026-11-16), section `solenoid`",
  "note": "single-wire winding, 180 turns; launched 2 mm from the axis along the field; 20 laps for the slowest",
  "energies_eV": [
   100.0,

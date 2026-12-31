@@ -1,6 +1,6 @@
-<!-- 2026-11-22. Experiment 2, stage 1. Registered in commit 3e2149f (PROTOCOL.md, predictions.json, predictions.md,
+<!-- 2026-11-22. Experiment 2, stage 1. Registered in commit 0588195 (PROTOCOL.md, predictions.json, predictions.md,
 slot_straight.toml and experiments/twin_rung1.py with its criteria), run once at that commit on the bench twin-r1, its
-records (runs.jsonl, results.json, results.md) committed in f17352b. The figures are drawn from those records alone by
+records (runs.jsonl, results.json, results.md) committed in e6d7269. The figures are drawn from those records alone by
 experiments/twin_rung1_figures.py. Sections 1 to 5 report the registered test. Section 6 was read from the results
 after the run, with theory computed afterwards to read them: Hypotheses, each with the stage-2 shot that tests it, not
 results. -->
@@ -48,7 +48,7 @@ of `benches/twin_r1.toml`. Before stage 2's knots rest on that instrument, it wa
 
 ## 2. What was registered, and when
 
-Stage 1 was registered on 2026-11-22 in commit 3e2149f: `PROTOCOL.md`, `predictions.json`, `predictions.md` and
+Stage 1 was registered on 2026-11-22 in commit 0588195: `PROTOCOL.md`, `predictions.json`, `predictions.md` and
 `slot_straight.toml` here, with `experiments/twin_rung1.py`. The protocol was written before any shot was tracked and
 revised the same day on reviews of its physics and of its gates, still before any was tracked (its section 6 lists what
 was run or known). `array16.lab` refuses to measure until those files are committed and stores with every measurement
@@ -58,7 +58,7 @@ static limit `DISCOUNT` = 0.61 to 0.95, the controls' `CONTROL_BAND` = 0.85 to 1
 slot depth's `WELL_BAND` = 0.80 to 1.25, the wells' `WELL_STEPS` = 2 scan steps, `BETA_TOL` = 2 × 10⁻³,
 `SENSE_STEPS` = 2, `LAMINATE_SDS` = 3 and a threshold's `WINDOW` of 5 energies.
 
-The rung stands on stage 0's instruments (commit 60e6235, its CI fixed in 3b878fa): the finite-volume sections, the ring
+The rung stands on stage 0's instruments (commit 146e0d3, its CI fixed in 5a6df5d): the finite-volume sections, the ring
 model with its compiled feeds and the multipactor instrument (`array16/guide/`), the section swept along a path
 (`array16/particles/sections.py`), the twin bench (`array16/twin/`), the design files (`designs/`) and the bench file.
 Stage 0's full-wave run (`experiments/twin_openems_line.py`) modelled R1's section on a backed board, a ground plane
@@ -97,7 +97,7 @@ What was predicted, each from the solved sections and formulas with no electron 
 
 ## 3. What ran
 
-One run, at commit 3e2149f with a clean tree (every record's `dirty` is false and its `registered` commit is the one it
+One run, at commit 0588195 with a clean tree (every record's `dirty` is false and its `registered` commit is the one it
 ran at), on the bench `twin-r1`: the guide `array16.twin:TwinGuide` on `designs/r1_rail_ring.toml` at realisation 1, the
 detector `TwinDetector` (pickups at 0 and 0.25 lap, a 1 pF collector), the vacuum `TwinVacuum` at 10⁻⁶ mbar, and the
 radio's `SimBackend` unused; the shots marked as drawn opened their design at realisation 0 beside the bench's guide,
